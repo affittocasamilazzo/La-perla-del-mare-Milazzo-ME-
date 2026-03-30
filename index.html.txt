@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Perla del Mare - Milazzo</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: #0a4d68;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+section {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #0a4d68;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🌅 LA PERLA DEL MARE</h1>
+<p>Milazzo (ME)</p>
+</header>
+
+<section>
+<h2>🏡 Benvenuti</h2>
+<p>
+Stai programmando le tue vacanze estive e cerchi un appartamento in posizione strategica tra il centro cittadino e il mare?
+<br><br>
+✨ Questa è la soluzione che fa al caso tuo!
+</p>
+</section>
+
+<section>
+<h2>🛏️ L'Appartamento</h2>
+<p>
+L’appartamento è ideale per ospitare fino a <b>5 persone</b> ed è dotato di tutti i comfort.
+</p>
+<ul>
+<li>Cucina soggiorno con divano letto</li>
+<li>Camera matrimoniale</li>
+<li>Bagno</li>
+<li>Balcone</li>
+<li>Veranda con zona lavanderia</li>
+</ul>
+</section>
+
+<section>
+<h2>📍 Posizione</h2>
+<p>
+Situato a soli <b>2 minuti dal mare</b> e <b>5 minuti dal centro</b> di Milazzo.
+<br><br>
+Nelle vicinanze troverai:
+supermercati, farmacie, tabacchi, panifici, pescherie ecc.
+</p>
+</section>
+
+<section>
+<h2>📞 Contatti & Prenotazioni</h2>
+<p>Contattaci direttamente su WhatsApp:</p>
+<a class="button" href="https://wa.me/393348572792">Scrivici su WhatsApp</a>
+</section>
+
+<section>
+<h2>📄 Codici</h2>
+<p>
+CIR: 19083049C236356<br>
+CIN: IT083049C2H6FAI2T2
+</p>
+</section>
+
+</body>
+</html>
